@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>✨ AI女友</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header id="top-bar">
+        <button id="btn-menu" class="icon-btn" title="菜单">☰</button>
+        <div class="title-group">
+            <span class="title-icon">✨</span>
+            <span id="title-text">AI女友</span>
+        </div>
+        <div class="header-actions">
+            <span id="status-dot" class="status-dot disconnected"></span>
+            <button id="btn-memory" class="icon-btn" title="记忆">🧠</button>
+        </div>
+    </header>
+
+    <!-- 侧边栏 - 角色选择和设置 -->
+    <aside id="sidebar" class="sidebar hidden">
+        <div class="sidebar-header">
+            <h3>✨ 设置</h3>
+            <button id="btn-sidebar-close" class="icon-btn">✕</button>
+        </div>
+        <div class="sidebar-content">
+            <!-- 角色选择 -->
+            <div class="setting-group">
+                <label>👤 选择角色</label>
+                <select id="character-select">
+                    <option value="">加载中...</option>
+                </select>
+                <div id="character-preview" class="character-card"></div>
+            </div>
+
+            <!-- 服务器连接 -->
+            <div class="setting-group">
+                <label>🔗 服务器地址</label>
+                <input type="text" id="server-host" placeholder="192.168.x.x" value="">
+                <input type="number" id="server-port" placeholder="8080" value="8080">
+                <button id="btn-reconnect" class="btn-secondary">重新连接</button>
+            </div>
+
+            <!-- 聊天设置 -->
+            <div class="setting-group">
+                <label>💬 你的昵称</label>
+                <input type="text" id="user-nickname" placeholder="输入你的昵称..." value="">
+                <button id="btn-save-nickname" class="btn-secondary">保存</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- 记忆面板 -->
+    <aside id="memory-panel" class="sidebar hidden right">
+        <div class="sidebar-header">
+            <h3>🧠 AI的记忆</h3>
+            <button id="btn-memory-close" class="icon-btn">✕</button>
+        </div>
+        <div class="sidebar-content" id="memory-content">
+            <p class="hint-text">加载中...</p>
+        </div>
+        <div class="memory-add">
+            <input type="text" id="memory-key" placeholder="标签（如：名字）">
+            <input type="text" id="memory-value" placeholder="内容（如：小明）">
+            <button id="btn-memory-save" class="btn-primary">记住</button>
+        </div>
+    </aside>
+
+    <!-- 遮罩层 -->
+    <div id="overlay" class="overlay hidden"></div>
+
+    <!-- 聊天区域 -->
+    <main id="chat-container">
+        <div id="chat-messages">
+            <!-- 欢迎消息 -->
+            <div class="message system-msg">
+                <div class="welcome-card">
+                    <div class="welcome-emoji">💕</div>
+                    <h2>嗨~ 我在等你呢</h2>
+                    <p>选择角色，开始聊天吧 ✨</p>
+                    <p class="hint-text">我会记住关于你的一切哦~</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 正在输入指示器 -->
+        <div id="typing-indicator" class="typing-indicator hidden">
+            <div class="typing-bubble">
+                <span></span><span></span><span></span>
+                <span class="typing-text">她正在输入...</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- 底部输入栏 -->
+    <footer id="input-bar">
+        <div class="input-wrapper">
+            <input type="text" id="message-input"
+                   placeholder="说点什么..."
+                   autocomplete="off"
+                   maxlength="500">
+            <button id="btn-send" class="send-btn" title="发送">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+            </button>
+        </div>
+    </footer>
+
+    <script src="/static/chat.js"></script>
+</body>
+</html>

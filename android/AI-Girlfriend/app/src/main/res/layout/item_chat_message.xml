@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingVertical="4dp">
+
+    <!-- AI 消息 (左对齐) -->
+    <LinearLayout
+        android:id="@+id/layout_ai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:orientation="vertical"
+        android:maxWidth="280dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_ai_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="她"
+            android:textSize="11sp"
+            android:textColor="#E879A8"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/tv_ai_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="..."
+            android:textSize="15sp"
+            android:textColor="#F0E6FF"
+            android:background="@drawable/bubble_ai"
+            android:padding="10dp"
+            android:maxWidth="280dp" />
+    </LinearLayout>
+
+    <!-- 用户消息 (右对齐) -->
+    <LinearLayout
+        android:id="@+id/layout_user"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:orientation="vertical"
+        android:maxWidth="280dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_user_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="..."
+            android:textSize="15sp"
+            android:textColor="#F0E6FF"
+            android:background="@drawable/bubble_user"
+            android:padding="10dp"
+            android:maxWidth="280dp" />
+    </LinearLayout>
+
+    <!-- 系统消息 (居中) -->
+    <TextView
+        android:id="@+id/tv_system"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text=""
+        android:textSize="12sp"
+        android:textColor="#7B6F99"
+        android:padding="6dp"
+        android:visibility="gone" />
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+// Top-level build file for AI-Girlfriend Android App
+// Requires Android Studio Hedgehog (2023.1.1) or newer
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.2.0'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}

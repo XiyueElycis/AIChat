@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AI女友主题 - 粉紫色调 -->
+    <style name="Theme.AIGirlfriend" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#E879A8</item>
+        <item name="colorPrimaryVariant">#C4628A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#F5A0C0</item>
+        <item name="colorOnSecondary">#1A1A2E</item>
+        <item name="android:colorBackground">#1A1A2E</item>
+        <item name="android:colorSurface">#16213E</item>
+        <item name="android:statusBarColor">#16213E</item>
+        <item name="android:navigationBarColor">#1A1A2E</item>
+        <item name="android:textColorPrimary">#F0E6FF</item>
+        <item name="android:textColorSecondary">#B8A9D4</item>
+    </style>
+
+    <style name="ChatBubble.User" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">#5B3E8C</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="contentPadding">10dp</item>
+    </style>
+
+    <style name="ChatBubble.AI" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">#2D2D5A</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="contentPadding">10dp</item>
+        <item name="strokeColor">#E879A8</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+</resources>

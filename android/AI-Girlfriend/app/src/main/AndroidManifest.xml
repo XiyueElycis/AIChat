@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 网络权限 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- 允许HTTP明文连接（局域网使用） -->
+    <application
+        android:allowBackup="true"
+        android:label="AI女友"
+        android:icon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AIGirlfriend"
+        android:usesCleartextTraffic="true">
+
+        <!-- 主界面：连接设置 -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="AI女友"
+            android:theme="@style/Theme.AIGirlfriend">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 聊天界面 -->
+        <activity
+            android:name=".ChatActivity"
+            android:label="聊天"
+            android:parentActivityName=".MainActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+</manifest>

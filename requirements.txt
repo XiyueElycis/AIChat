@@ -1,0 +1,51 @@
+# ===== 核心依赖 =====
+requests>=2.28.0
+
+# ===== Web 服务 =====
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=12.0
+
+# ===== 视觉模块 =====
+# 摄像头 + 图像处理
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+
+# YOLOv8 人脸识别训练
+ultralytics>=8.0.0
+PyYAML>=6.0
+
+# ===== 语音模块 =====
+# 语音识别 (STT)
+openai-whisper>=20231117
+SpeechRecognition>=3.10.0
+
+# 本地语音合成 (TTS)
+pyttsx3>=2.90
+
+# Edge TTS (免费云端语音合成)
+edge-tts>=6.1.0
+
+# 音频处理
+sounddevice>=0.4.6
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# ===== 可选: 本地语音克隆 =====
+# Coqui TTS (需要GPU, 约1.8GB模型下载)
+# TTS>=0.22.0
+# torch>=2.0.0
+# torchaudio>=2.0.0
+
+# ===== 可选: 播放音频 =====
+# playsound>=1.3.0
+
+# ===== 可选: OpenAI TTS API =====
+# 使用 openai 官方库或直接用 requests 即可
+
+# ===== 安装命令 =====
+# 基础版 (视觉+语音+Edge TTS):
+#   pip install -r requirements.txt
+#
+# 完整版 (含本地语音克隆):
+#   pip install -r requirements.txt TTS torch torchaudio
